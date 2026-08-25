@@ -87,49 +87,32 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
 
 <img
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hypercat101&theme=tokyonight"
-  width="100%"
+  width="90%"
   alt="Hyper's GitHub Profile Details"
 />
 
-<br/>
+<br/><br/>
 
 <img
   src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hypercat101&theme=tokyonight"
-  height="180"
+  width="44%"
   alt="Hyper's GitHub Stats"
 />
-
+&nbsp;
 <img
   src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hypercat101&theme=tokyonight"
-  height="180"
+  width="44%"
   alt="Hyper's Top Languages"
 />
 
-<br/>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hypercat101&theme=tokyonight"
-  height="180"
-  alt="Hyper's Most Used Languages"
-/>
+<br/><br/>
 
 <img
   src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hypercat101&theme=tokyonight&utcOffset=-7"
-  height="180"
+  width="44%"
   alt="Hyper's Productive Time"
 />
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
-
-## Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hypercat101&theme=tokyo-night&hide_border=false&radius=10)](https://github.com/hypercat101)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
