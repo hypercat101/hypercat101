@@ -7,14 +7,14 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
 
 ## About
 
-Developer from the US focused on FiveM and Garry's Mod scripting. I build custom resources and tools, and spend a lot of time digging into AI and experimenting with ways to work with it more effectively.
+Developer from the US focused on FiveM and Garry's Mod scripting. I build custom resources and tools, and spend a lot of time digging into AI trying to work with it more.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%"/>
 
 ## Languages
 
@@ -63,12 +63,12 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
   <img src="https://img.shields.io/badge/Pterodactyl-19b9d4?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Pterodactyl" title="Pterodactyl" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
 
 ## Always Learning
 
-> I'm constantly picking up new things, whether it's a new framework or just going deeper into something I've been curious about. Here's what I've been exploring lately:
+> I'm constantly picking up new things whether it's a new framework, or just going deeper on something I've been curious about. Here's what I've been exploring lately:
 
 <p align="left">
   <img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5" />
@@ -78,48 +78,58 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
   <img src="https://img.shields.io/badge/Game_Dev-239120?style=for-the-badge&logo=unity&logoColor=white" alt="Game Dev" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%"/>
 
 ## My GitHub in Numbers
 
 <div align="center">
 
 <img
-  src="https://streak-stats.demolab.com?user=hypercat101&theme=tokyonight&hide_border=false&border_radius=10"
-  alt="Hyper's GitHub Streak"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hypercat101&theme=tokyonight"
+  width="100%"
+  alt="Hyper's GitHub Profile Details"
 />
 
-<br/><br/>
+<br/>
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=hypercat101&show_icons=true&theme=tokyonight&hide_border=false&border_radius=10&include_all_commits=true&count_private=true&cache_seconds=86400"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hypercat101&theme=tokyonight"
+  height="180"
   alt="Hyper's GitHub Stats"
 />
 
-<br/><br/>
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hypercat101&theme=tokyonight"
+  height="180"
+  alt="Hyper's Top Languages"
+/>
+
+<br/>
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hypercat101&layout=compact&theme=tokyonight&hide_border=false&border_radius=10&langs_count=10&cache_seconds=86400"
-  alt="Hyper's Top Languages"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hypercat101&theme=tokyonight"
+  height="180"
+  alt="Hyper's Most Used Languages"
+/>
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hypercat101&theme=tokyonight&utcOffset=-7"
+  height="180"
+  alt="Hyper's Productive Time"
 />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
 
 ## Contribution Activity
 
 <div align="center">
 
-<a href="https://github.com/hypercat101">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=hypercat101&theme=tokyo-night&hide_border=false&radius=10"
-    alt="Hyper's GitHub Activity Graph"
-  />
-</a>
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hypercat101&theme=tokyo-night&hide_border=false&radius=10)](https://github.com/hypercat101)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
