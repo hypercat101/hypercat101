@@ -7,14 +7,14 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
 
 ## About
 
-Developer from the US focused on FiveM and Garry's Mod scripting. I build custom resources and tools, and spend a lot of time digging into AI trying to work with it more.
+Developer from the US focused on FiveM and Garry's Mod scripting. I build custom resources and tools, and spend a lot of time digging into AI and experimenting with ways to work with it more effectively.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%" />
 
 ## Languages
 
@@ -31,7 +31,6 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" title="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" title="PHP" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash" title="Bash" />
-
 </p>
 
 ## Frameworks & Libraries
@@ -64,45 +63,63 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
   <img src="https://img.shields.io/badge/Pterodactyl-19b9d4?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Pterodactyl" title="Pterodactyl" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
 
 ## Always Learning
 
-> I'm constantly picking up new things whether it's a new framework, or just going deeper on something I've been curious about. Here's what I've been exploring lately:
+> I'm constantly picking up new things, whether it's a new framework or just going deeper into something I've been curious about. Here's what I've been exploring lately:
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Unreal Engine 5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5" />
+  <img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/AI & LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI & LLMs" />
-  <img src="https://img.shields.io/badge/Game Dev-239120?style=for-the-badge&logo=unity&logoColor=white" alt="Game Dev" />
+  <img src="https://img.shields.io/badge/AI_%26_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI & LLMs" />
+  <img src="https://img.shields.io/badge/Game_Dev-239120?style=for-the-badge&logo=unity&logoColor=white" alt="Game Dev" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=header" width="100%" />
 
 ## My GitHub in Numbers
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=hypercat101&theme=tokyonight&hide_border=false&border_radius=10)
+<img
+  src="https://streak-stats.demolab.com?user=hypercat101&theme=tokyonight&hide_border=false&border_radius=10"
+  alt="Hyper's GitHub Streak"
+/>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hypercat101&show_icons=true&theme=tokyonight&hide_border=false&border_radius=10&count_private=true)
+<br/><br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hypercat101&layout=compact&theme=tokyonight&hide_border=false&border_radius=10)
+<img
+  src="https://github-readme-stats.vercel.app/api?username=hypercat101&show_icons=true&theme=tokyonight&hide_border=false&border_radius=10&include_all_commits=true&count_private=true&cache_seconds=86400"
+  alt="Hyper's GitHub Stats"
+/>
+
+<br/><br/>
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hypercat101&layout=compact&theme=tokyonight&hide_border=false&border_radius=10&langs_count=10&cache_seconds=86400"
+  alt="Hyper's Top Languages"
+/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header" width="100%" />
 
 ## Contribution Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hypercat101&theme=tokyo-night&hide_border=false&border_radius=10)](https://github.com/hypercat101)
+<a href="https://github.com/hypercat101">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=hypercat101&theme=tokyo-night&hide_border=false&radius=10"
+    alt="Hyper's GitHub Activity Graph"
+  />
+</a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&reversal=true" width="100%" />
