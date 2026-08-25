@@ -106,13 +106,5 @@ Developer from the US focused on FiveM and Garry's Mod scripting. I build custom
 />
 
 <br/><br/>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hypercat101&theme=tokyonight&utcOffset=-7"
-  width="44%"
-  alt="Hyper's Productive Time"
-/>
-
 </div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=80&section=footer&reversal=true" width="100%"/>
